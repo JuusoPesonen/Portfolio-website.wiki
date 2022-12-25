@@ -1,1 +1,1 @@
-Made by Juuso Pesonen
+Portfolio website made by Juuso Pesonen
